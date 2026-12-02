@@ -10,6 +10,17 @@ TODO:
 6. Write a function (or use sklearn) to split the dataset into training, testing, and validation.
 7. Write a function that plots our results with any important metrics
 
+To download data, run:
+jupyter nbconvert --to notebook --execute downloadData.ipynb
+Because this script can be slow, you can alternatively just download the data locally and then extract into the directory called ffhq_portraits.
+
+
+For learning suite, run:
+jupyter nbconvert --to notebook --execute project.ipynb
+
+
+
+
 
 
 examplemain() {
