@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# other
+ffhq_portraits/
+wikiart_portraits/
+.vscode/
+thumbnails128x128.zip
+downloadData(PAINTINGS).py
+
