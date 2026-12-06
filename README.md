@@ -32,7 +32,7 @@ Alternatively, download the dataset manually and extract its contents into the `
 
 The primary notebook for this project is:
 
-**`projectMSE+del+SSIM.ipynb`**
+**`executeme.ipynb`**
 
 This notebook contains the complete workflow for preprocessing the dataset, constructing CNN architectures, training models, and evaluating their colorization performance.
 
@@ -45,7 +45,7 @@ The project supports two execution modes: **training a new model** or **loading 
 1. Clone or download the repository.
 2. Install the required Python dependencies.
 3. Download and extract the FFHQ dataset into the `ffhq_portraits/` directory, if it is not already present.
-4. Open `projectMSE+del+SSIM.ipynb` in Jupyter Notebook or JupyterLab.
+4. Open `executeme.ipynb` in Jupyter Notebook or JupyterLab.
 
 The main notebook also imports functionality from several supporting notebooks:
 
@@ -78,7 +78,7 @@ Execute the notebook cells sequentially.
 Alternatively, execute the notebook from the command line:
 
 ```bash
-jupyter nbconvert --to notebook --execute "projectMSE+del+SSIM.ipynb"
+jupyter nbconvert --to notebook --execute "executeme.ipynb"
 ```
 
 #### 4. Results
